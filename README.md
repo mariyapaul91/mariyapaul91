@@ -1,6 +1,3 @@
-# mariyapaul
-Professional QA and Test Automation Portfolio
-
 # Hi there, I'm Mariya Paul 👋
 
 ## Senior QA Analyst | Performance Testing | Test Automation
